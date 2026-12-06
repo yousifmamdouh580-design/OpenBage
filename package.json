@@ -1,0 +1,8 @@
+{
+  "name": "heart-care-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "حقيبة رعاية مرضى القلب المفتوح - كلية تمريض جامعة الفيوم",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test/api.test.js" }
+}
